@@ -14,6 +14,7 @@ const lato = Lato({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://soulsync.in"),
   title: "Soul Sync | Premium Domain for Sale",
   description: "Soul Sync - The perfect domain for your next dating platform or connection app. Contact us for inquiries.",
   keywords: ["dating", "domain for sale", "soul sync", "dating platform", "premium domain", "app development"],
